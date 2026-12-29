@@ -1,0 +1,1 @@
+# repo-scan-submodule-fixture
